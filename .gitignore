@@ -1,0 +1,7 @@
+.env
+ts-out/
+memoryBackups/
+projectImages/
+node_modules/
+webPagesCache/
+.DS_Store
